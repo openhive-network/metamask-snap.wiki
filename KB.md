@@ -122,7 +122,23 @@ If you prefer watching the video, over the text documentation, we created a simp
 
 ## Transaction signing
 
-TODO
+You can also use the MetaMask integration in our dApp for transaction signing. You can sign using different authority levels, which are automatically selected from the transaction provided in the API JSON form. Here is a simple tutorial on how to sign & broadcast the transaction:
+
+1. Navigate to Transaction signing from the left menu
+
+    <img src="./assets/images/kb/dapp-16-menu-tx-sign.png" alt="Sign transaction menu" width="400"/>
+
+1. Paste the transaction in API JSON form to the editable textarea and click "Sign transaction" whenever you are ready for signing:
+
+    <img src="./assets/images/kb/dapp-17-sign-tx.png" alt="Create account card" width="600"/>
+
+1. Review the transaction and approve if valid:
+
+    <img src="./assets/images/kb/dapp-18-approve-tx.png" alt="Create account card" width="400"/>
+
+1. Now, there should be a signed transaction below the "Sign transaction" button. You can either copy the signed transaction or broadcast it directly to the blockchain, using: "Broadcast signed transaction":
+
+    <img src="./assets/images/kb/dapp-19-broadcast-tx.png" alt="Create account card" width="600"/>
 
 ## Memo encryption
 

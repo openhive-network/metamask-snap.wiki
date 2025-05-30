@@ -134,15 +134,67 @@ You can also use the MetaMask integration in our dApp for transaction signing. Y
 
 1. Review the transaction and approve if valid:
 
-    <img src="./assets/images/kb/dapp-18-approve-tx.png" alt="Create account card" width="400"/>
+    <img src="./assets/images/kb/dapp-18-approve-tx.png" alt="Approve transaction in MetaMask" width="400"/>
 
 1. Now, there should be a signed transaction below the "Sign transaction" button. You can either copy the signed transaction or broadcast it directly to the blockchain, using: "Broadcast signed transaction":
 
     <img src="./assets/images/kb/dapp-19-broadcast-tx.png" alt="Create account card" width="600"/>
 
-## Memo encryption
+## Memo Encryption
 
-TODO
+Hive Bridge provides a user-friendly interface for encrypting and decrypting memos, ensuring your private messages on the Hive blockchain remain secure. This feature is accessible via the "Memo encryption" section in the dApp.
+
+<img src="./assets/images/kb/dapp-20-memo-encryption-menu.png" alt="Memo encryption menu" width="400"/>
+
+Memo encryption allows you to send confidential messages on the Hive blockchain. Only the intended recipient can decrypt and read the message, as it is encrypted using public-key cryptography. This is especially useful for sending sensitive information, such as private notes or payment references.
+
+### Encryption
+
+1. Navigate to the "Memo encryption" section and choose the "Encrypt" tab.
+
+    <img src="./assets/images/kb/dapp-21-encrypt-select.png" alt="Encrypt selection" width="400"/>
+
+1. Enter the Message and Recipient
+
+    * Input the text you wish to encrypt.
+    * Specify the recipient. You can enter:
+        * A Hive username (the system will use their memo public key).
+        * Any valid Hive public key.
+        * Your own public key (by selecting "Use my memo key").
+
+    <img src="./assets/images/kb/dapp-22-encrypt-gtg.png" alt="Encrypt memo" width="600"/>
+
+1. Click the "Encrypt" button. The dApp will prompt MetaMask to sign and approve the encryption operation.
+
+1. Carefully review the content and recipient details. Approve the operation in MetaMask to proceed.
+
+    <img src="./assets/images/kb/dapp-23-approve-encrypt.png" alt="Approve encryption in MetaMask" width="400"/>
+
+1. After approval, the encrypted memo will be displayed below the "Encrypt" button. Copy this content and share it with the intended recipient.
+
+    <img src="./assets/images/kb/dapp-24-show-encrypted.png" alt="Encrypted content container" width="600"/>
+
+**Note:** The encrypted memo will be in the standard Hive format, starting with `#`. Only the recipient with the correct private key can decrypt it.
+
+### Decryption
+
+1. Switch to the "Decrypt" tab in the "Memo encryption" section.
+
+    <img src="./assets/images/kb/dapp-25-decrypt-select.png" alt="Decrypt selection" width="400"/>
+
+1. Enter the encrypted content (must start with `#`) into the provided field.
+
+    <img src="./assets/images/kb/dapp-26-decrypt-gtg.png" alt="Decrypt memo" width="600"/>
+
+1. Click the "Decrypt" button. MetaMask will prompt you to approve the decryption operation using your derived Hive memo key.
+
+1. Review the content and the key being used for decryption. Approve the operation in MetaMask.
+
+    <img src="./assets/images/kb/dapp-27-approve-decrypt.png" alt="Approve decryption in MetaMask" width="400"/>
+
+1. After approval, the decrypted message will be shown below the "Decrypt" button.
+
+    <img src="./assets/images/kb/dapp-28-show-decrypted.png" alt="Decrypted content container" width="600"/>
 
 ## Development Setup
 

@@ -20,7 +20,7 @@ The Snap offers the following features:
 
 The project places a strong emphasis on security.
 
-To meet Meta Mask requirements, it was analyzed by one of MetaMask-approved auditors: [Hacken](https://hacken.io) and result in report: [Hive Snap audit.pdf](https://github.com/user-attachments/files/20511504/Hacken_Hive_dApp_Hive_Snap_Audit_May2025.pdf)
+To meet MetaMask requirements, it was analyzed by one of MetaMask-approved auditors: [Hacken](https://hacken.io) and result in report: [Hive Snap audit.pdf](./assets/documents/Hacken_Hive_dApp_Hive_Snap_Audit_May2025.pdf)
 
 ### Security Notes
 
@@ -39,7 +39,7 @@ To meet Meta Mask requirements, it was analyzed by one of MetaMask-approved audi
 
 ### Application source code
 
-Clone the repository and its submodules: `git clone --recurse-submodules https://github.com/openhive-network/metamask-snap`.
+Clone the repository and its submodules: `git clone --recurse-submodules https://gitlab.syncad.com/openhive-network/metamask-snap`.
 
 The project structure includes:
 
@@ -67,7 +67,7 @@ The project structure includes:
 
 1. Install MetaMask Flask.
 1. Run `pnpm start`.
-1. Connect to the MetaMask, by hosting your own version of the [dApp](https://github.com/openhive-network/wallet-dapp) and using `local:http://localhost:8080` as the Snap's source.
+1. Connect to the MetaMask, by hosting your own version of the [dApp](https://gitlab.syncad.com/openhive-network/wallet-dapp) and using `local:http://localhost:8080` as the Snap's source.
 1. Install the Snap using the dApp.
 1. Approve the requested permissions.
 1. Use the Snap to sign Hive transactions, encrypt/decrypt buffers, and retrieve your underlying public keys.

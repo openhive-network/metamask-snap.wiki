@@ -29,6 +29,75 @@ To meet MetaMask requirements, it was analyzed by one of MetaMask-approved audit
 * **Input validation is performed on all transaction data**.
 * **No sensitive data is stored in browser storage**.
 
+## On-chain usage
+
+> We came for the honey, stayed for the decentralization
+
+This should be a start point for the majority of non-technical Hive users.
+Follow this guideline to start using official release of Hive Wallet in MetaMask!
+
+If you prefer watching the video, over the text documentation, we created a simple presentation on how to use Hive Bridge - official dApp, integrating multiple wallets (including MetaMask) to operate on the Hive blockchain:
+
+[![Hive Bridge presentation](https://img.youtube.com/vi/zKT1GXO6G-0/0.jpg)](https://www.youtube.com/watch?v=zKT1GXO6G-0)
+
+### Snap installation
+
+1. [Install MetaMask extension for your browser](https://metamask.io/download) and configure it, if you have not done it already
+1. Navigate to [our official dApp](https://auth.openhive.network/)
+1. Click "Connect your wallet now"
+    ![Connect your wallet now card](./assets/images/kb/dapp-01-connect.png)
+1. Next, install our Snap
+    ![Snap installation window](./assets/images/kb/dapp-02-install.png)
+1. Navigate to the window opened by MetaMask, review and accept the Third-party software notice, which informs the user that this snap was developed a third party team, in this case Hive Community, and not by Consensys:
+    ![Third party notice](./assets/images/kb/dapp-03-third-party.png)
+1. Now you can connect to the npm registry in order to retrieve our official Snap distribution:
+    ![Connection confirmation window](./assets/images/kb/dapp-04-connect-npm.png)
+1. Review permissions carefully and Confirm in order to connect to our dApp:
+    ![Permissions window](./assets/images/kb/dapp-05-confirm.png)
+1. Some permissions require extra consideration, which MetaMask highlights during the installation. Review and accept the warning statement by clicking "Confirm".
+    ![Extra confirmation window](./assets/images/kb/dapp-06-confirm-extra.png)
+1. You have completed the installation of the Hive Wallet MetaMask Snap! Please click "OK" to proceed to the final screen in the installation.
+    ![Confirmation window](./assets/images/kb/dapp-07-complete.png)
+1. Now when you have succesfully connected to the MetaMask, and have Hive Wallet on board, the system will check if there is any account connected to the public keys derived from your Hive Wallet.
+
+### I don't have a Hive account
+
+1. Creating a new Hive account has never been so easy! You should be now prompted with a few possible decisions to make and in this step, we will cover the first one, which is: "Request account creation". Please click on the button:
+    ![Derived public keys view](./assets/images/kb/dapp-08-no-acc-connector.png)
+1. Now, just enter the new name for your new Hive account, copy the link and send it to your friend! (See [I want to process account creation request](#i-want-to-process-account-creation-request))
+    ![Account name selector](./assets/images/kb/dapp-09-no-acc-create.png)
+
+### I have a Hive account
+
+1. If you already own a Hive account and want to update your account to use MetaMask, click on "Update account authority" when prompted:
+    ![Derived public keys view](./assets/images/kb/dapp-10-update-acc.png)
+1. Now, provide your account name, select the authority level(s) you want to update, and copy the signing link in order to update your account in a fast, user-friendly way. You can also copy entire transaction in JSON form, if you prefer to do it manually or in your own, safe, offline environment:
+    ![Update keys selection](./assets/images/kb/dapp-11-select-update-keys.png)
+1. After that, you can login to our dApp using any other way, like Keychain or PeakVault and update your authority:
+    ![Authority update card](./assets/images/kb/dapp-12-authority-update-card.png)
+1. Now, you can re-check for Hive accounts and process with [connecting Hive account with imported MetaMask derived keys](#i-have-a-hive-account-with-metamask-keys-imported)
+
+### I have a Hive account with MetaMask keys imported
+
+1. We are happy to hear that! If your derived keys are already used by any Hive account, just select it from the list, or enter the account name directly and click "Import":
+    ![Import account card](./assets/images/kb/dapp-13-import-acc.png)
+1. Congratulations! You have succesfully connected your Hive account with MetaMask! You can now sign transaction, encode & decode messages and many more! Remember to tell your friends about Hive MetaMask integration!
+    ![Congratulations screen](./assets/images/kb/dapp-14-wallet-selected.png)
+
+### I want to process account creation request
+
+1. Another day, another bee... 🐝 - Let's process your friend's request to join our wonderful Hive community! It is as simple as just entering the URL, you have received and choosing from account creation type (default - paid, or claimed) with optional VESTS delegation:
+    ![Create account card](./assets/images/kb/dapp-15-process-acc-create.png)
+1. Congratulations! You hear that buzzing? Yeah, it’s not going away
+
+## Transaction signing
+
+TODO
+
+## Memo encryption
+
+TODO
+
 ## Development Setup
 
 ### Prerequisites
